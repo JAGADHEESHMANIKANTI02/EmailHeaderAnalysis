@@ -1,0 +1,215 @@
+Delivered-To: manikantijagadheesh02@gmail.com
+Received: by 2002:a05:7412:42a2:b0:15e:f740:1495 with SMTP id a34csp2084424rdd;
+        Tue, 15 Jul 2025 06:00:37 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IEMrTQfR7w+hh+msSoK4M8CDv5PydjXWpBN0Xyrkyw/AXQh6RXixrecj/iFu9VdAJ1yErBh
+X-Received: by 2002:a05:6402:22ba:b0:607:7de4:598b with SMTP id 4fb4d7f45d1cf-611e7636978mr9724299a12.9.1752584437396;
+        Tue, 15 Jul 2025 06:00:37 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1752584437; cv=none;
+        d=google.com; s=arc-20240605;
+        b=F+CUGNKnfPx5h7R6HtvIZKf8MthImTRfJ3kQSh+mwndpMWc2pKL5ktwjqPba3vc9Fy
+         exgW2JOH5BzPps1fpXlB56B0Dg24bv+eIpIGsgcZrQUQatG5pj1SXcUDCbNGEHtjJBlw
+         y6ymsGNXRE11b1QhexI723vLJTUrz6ZKRlhMqGINSr/quJH++cKPNSqXzIZj0xJFaT8q
+         fq5HHaWekW9jDVehURrO1PezQtZ05ae0Z/5xb/mNBWSfgKRb8Pnv/hJU3jA6kCTX1QGv
+         TYbGWngEj5bAfH6pVd+nqqiGNGr9vRwDA/EeUCAWfdBaxMClSyzgQGH3nQSBMVna3cPo
+         W+DQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=list-unsubscribe-post:list-unsubscribe:feedback-id
+         :content-transfer-encoding:mime-version:date:subject:to:from
+         :message-id:dkim-signature;
+        bh=WnXUpzNxPrD1JUS6zEftWphdl6JHH8rZjI/yR24S7lA=;
+        fh=GkuJxvmWgzmHgyuvz1TJJd7NSdKpCHPQqjBVjCltcWg=;
+        b=cszm5tIz/tsdJHuazO5xYF+j/6JsNPIAD77SB1dn5krvyO63H9fLy01ftPSsS8rCGg
+         WLeTXE9JuMitROP5YRtI17yon+A3+FpuUvLcr++IJhhZrnFWIw7PbDiFhmuN7IpIceTu
+         oDlRyh8gxIqEzSpbnY4muELW5Rc8u2+lxianiQA1y3mfv1AWb2iQ1aG631PnRRp4zr3M
+         XfXI9L7/2urcEbqfQeFiwfodCjwRTxBfUa5a0JcadGjcwonGdrW+DpeV8tACKb9CgIqt
+         y9kFUJRcAW0SHn7AXlQZQs2D7IAD1EExmKsevfLy9vFHEae5LxAf2nrll5lntXcyO5ts
+         yFig==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@jobrapidoalert.com header.s=ml01-2048 header.b=mrzeUWf8;
+       spf=pass (google.com: domain of jradmin@jobrapidoalert.com designates 93.174.69.245 as permitted sender) smtp.mailfrom=jradmin@jobrapidoalert.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=jobrapidoalert.com
+Return-Path: <jradmin@jobrapidoalert.com>
+Received: from smtp69245.transactional.jobrapidoalert.com (smtp69245.transactional.jobrapidoalert.com. [93.174.69.245])
+        by mx.google.com with ESMTPS id 4fb4d7f45d1cf-611c9708ef2si8663793a12.252.2025.07.15.06.00.37
+        for <manikantijagadheesh02@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Tue, 15 Jul 2025 06:00:37 -0700 (PDT)
+Received-SPF: pass (google.com: domain of jradmin@jobrapidoalert.com designates 93.174.69.245 as permitted sender) client-ip=93.174.69.245;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@jobrapidoalert.com header.s=ml01-2048 header.b=mrzeUWf8;
+       spf=pass (google.com: domain of jradmin@jobrapidoalert.com designates 93.174.69.245 as permitted sender) smtp.mailfrom=jradmin@jobrapidoalert.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=jobrapidoalert.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; s=ml01-2048; d=jobrapidoalert.com;
+ h=X-CSA-Complaints:Message-ID:From:To:Subject:Date:MIME-Version:Content-Type:
+ Content-Transfer-Encoding:Feedback-ID:List-Unsubscribe:List-Unsubscribe-Post:
+ To:From:Subject:Reply-To; t=1752584437; x=1752886837;
+ bh=WnXUpzNxPrD1JUS6zEftWphdl6JHH8rZjI/yR24S7lA=;
+ b=mrzeUWf8+pYVoh92qyTRRp+vMz9tE+HjbZGMJceCcjyiZ5iH7b8As89h1dKF8LK1B6qfemxgo6qU
+   W9jhvMlKsX6Uor/R0fk5jYkiNsFORp9Mmz6ZWFKcPziMdIUGpqdFIK7yAc36ZG0xaIYLbnTOB8c8
+   9qDOKLXwy5Ofz7o5chnpzdtwZPanPpS4zoWY1XHOtb+5/fpXi3kCOgm+CYjAxWvB6+a9jdbQao2U
+   bqwqRBG0jmyrIC89KT1eCd8rEZaxMD1uc2wD6U51xcELnNzXg2fS4NOfTnz9ahBM5iEWnkiSHG3w
+   wLjsQA2k9+loNHxKxWAnYJBaeIGGJmSoOFJn0w==
+X-CSA-Complaints: whitelist-complaints@eco.de
+Message-ID: <2d164111-2ada-49cb-a3fe-337606ac5d45@jobrapidoalert.com>
+From: =?UTF-8?Q?Jobrapido?= <alert@jobrapidoalert.com>
+To: manikantijagadheesh02@gmail.com
+Subject: =?UTF-8?Q?Confirm_your_job_search_for=3A_Deloitte=2FBangalore?=
+Date: Tue, 15 Jul 2025 15:00:36 +0200
+MIME-Version: 1.0
+Content-Type: text/html;
+	charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+X-Priority: 3
+Feedback-ID: 75093:75093.in:in.confirm-venus:musvc
+List-Unsubscribe: <mailto:75093.140995064.3ee5dc6c-5736-4009-bad6-d9f5acaa9f9f.1.6048@unsubscribe.musvc.com>, <https://jobrapidoadmin.musvc2.net/e/o?q=7%3dDXOc0%26E%3dF%26H%3dCcIb%26v%3dTIdFbJdCW%26w%3dWl8J8jYr-YDVK-XGcN-6h7K-8F9J5j4pcmbu%269%3dt43Cr43NpCpAh7w9lLwd9_KfwW_WOAt4xF.jH2%26Cz%3dYMWA%26J%3dvY5br.9t4xFzI.rIt%267%3d2OzOrV.u89%268jN%3dwN1I_7uZs_H5_ytht_99_7uZs_G0nXCcj.825pE8J.jH2_LXve_Vm97IuMtHk_KfwW_UuIwM4O1_H5NpH3M.hL5R_ytht_09x8_ytht_07FXGbNYGYI_LXve_VCApMo_KfwW_VsWl8J8jYr-YDVK-XGcN-65h4ph7K-8F9J5j4pcmbu_LXve_VCBsppL9_LXve_WkT_7uZs_GZp7cp_ytht_07KdAa%269%3dY0ZJV9ZHd>
+X-Abuse: Please report abuse here: https://jobrapidoadmin.musvc2.net/p?c=75093
+X-msgtype: t
+X-rpcampaign: JobrapidoSrlasociounico_6834
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-BPS1: 140995064:1:6048:75093:
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://=
+www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html><head>=0A  <met=
+a name=3D"viewport" content=3D"width=3Ddevice-width">=0A  <meta http-eq=
+uiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">=0A  <title=
+>Jobrapido</title>=0A  <style>=0A    * {=0A      margin: 0;=0A      pad=
+ding: 0;=0A    }=0A=0A    img {=0A      max-width: 100%;=0A    }=0A=0A =
+   body {=0A      -webkit-font-smoothing: antialiased;=0A      -webkit-=
+text-size-adjust: none;=0A      width: 100% !important;=0A      height:=
+ 100%;=0A      font-family: Arial, sans-serif;=0A    }=0A=0A    table {=
+=0A      border-spacing: 0;=0A    }=0A  </style>=0A</head><body bgcolor=
+=3D"#E9E9E9" style=3D"background-color:#E9E9E9;">=0A  <!-- container --=
+>=0A  <!--[if !mso 9]><!-->=0A  <div style=3D"display:none;font-size:1p=
+x;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidde=
+n;mso-hide:all;font-family: sans-serif;">=0A        Confirm Job Alert. =
+Confirm your email address to access all the services offered by Jobrap=
+ido as previously agreed upon registration. =0A </div>=0A  <!--<![endif=
+]-->=0A  <!--[if mso]> <table width=3D"600" height=3D"100%" bgcolor=3D"=
+#E9E9E9" style=3D"padding:0!important;margin:0 auto;background-color:#E=
+9E9E9;width:"600px" align=3D"center" cellspacing=3D"0" cellpadding=3D"0=
+"> <tr> <td> <![endif]-->=0A  <table width=3D"100%" bgcolor=3D"#E9E9E9"=
+ style=3D"padding:0;margin:0 auto;background-color:#E9E9E9;max-width:60=
+0px;width: 100%;">=0A       <tr>=0A          <td align=3D"right"><a tra=
+ck=3D"yes" href=3D"https://in.jobrapido.com/?jr_payload=3DeyJhbGciOiJIU=
+zI1NiIsInR5cCI6IkpXVCJ9.eyJwcm9kdWN0IjoiQ09ORklSTUFUSU9OX1VOU1VCU0NSSUJ=
+FIiwidGltZXN0YW1wIjoxNzUyNTg0NDI2OTUyLCJhY3Rpb24iOiJVTlNVQlNDUklCRSIsIm=
+NvbW11bmljYXRpb25faWQiOiJmYzE4ZGQyNC1kZWE4LTQ4MGUtOWU1YS1hYWQ4OTRlYjNhM=
+TMiLCJqb2JzZWVrZXJfaWQiOjI1MDMyNjA5MzU2NywicGF5bG9hZCI6e319.YpXV_9x6PWx=
+RD3n7V9TJqYstKoQQLcsEK9fEmuCNp0k" style=3D"font-size:11px;color: #0f0f0=
+f;text-decoration:none;padding: 10px 0;float:right;">Unsubscribe</a></t=
+d>=0A        </tr>=0A    <tr>=0A      <td>=0A        <table class=3D"bo=
+dy-wrap" width=3D"100%" style=3D"margin:0 auto;max-width:600px;" border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0">=0A          <tr>=0A        =
+    <td style=3D"text-align:center;padding:15px 0;font-family: Arial, s=
+ans-serif;"> <a track=3D"yes" href=3D"https://in.jobrapido.com/"> <img =
+style=3D"padding: 0; margin: 0;" src=3D"https://brands.jobrapido.com/20=
+17/Jobrapido/mass_mail/logo.png" alt=3D"Jobrapido" border=3D"0"> </a>  =
+            </td>=0A          </tr>=0A        </table>=0A        <!-- t=
+itle -->=0A        <table width=3D"100%" bgcolor=3D"#ffffff" style=3D"m=
+argin:0 auto;max-width:600px;background-color:#ffffff;font-size:18px;" =
+border=3D"0" cellspacing=3D"0" cellpadding=3D"0">=0A          <tr style=
+=3D"width:100%;border:0;">=0A            <td style=3D"padding:30px 4% 0=
+;" align=3D"center">=0A              <p style=3D"padding: 0; margin: 0;=
+"><a style=3D" font-size:20px;font-family: Arial, sans-serif;font-weigh=
+t: bold;color:#0f0f0f;text-decoration: none;" href=3D"https://in.jobrap=
+ido.com/?jr_payload=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwcm9kdWN0=
+IjoiT05FVEFQIiwidGltZXN0YW1wIjoxNzUyNTg0NDI2OTUyLCJhY3Rpb24iOiJDT05GSVJ=
+NIiwiY29tbXVuaWNhdGlvbl9pZCI6IjJkMTY0MTExLTJhZGEtNDljYi1hM2ZlLTMzNzYwNm=
+FjNWQ0NSIsImpvYnNlZWtlcl9pZCI6MjUwMzI2MDkzNTY3LCJwYXlsb2FkIjp7IndoYXQiO=
+iJkZWxvaXR0ZSIsIndoZXJlIjoiYmFuZ2Fsb3JlIiwicmFkaXVzIjoiIn19.9hMMlvHHzjj=
+eS3OgEbQT906Gp5IsmDTGwlPZ_i4PtEU">Confirm Job Alert </a></p>=0A        =
+    </td>=0A          </tr>=0A        </table>=0A        <!-- end title=
+ -->=0A        <!-- text -->=0A        <table width=3D"100%" bgcolor=3D=
+"#ffffff" style=3D"margin:0 auto;max-width:600px;background-color:#ffff=
+ff;font-size:18px;" border=3D"0" cellspacing=3D"0" cellpadding=3D"0">=0A=
+          <tr style=3D"width:100%;border:0;">=0A            <td style=3D=
+"padding:30px 4%;color:#0f0f0f;">=0A              <p align=3D"center" s=
+tyle=3D"font-size:16px;line-height:22px;font-family: Arial, sans-serif;=
+padding: 0; margin: 0;"> Confirm your email address to access all the s=
+ervices offered by Jobrapido as previously agreed upon registration. Yo=
+u can check the =E2=80=9CMy Searches=E2=80=9D area to edit or remove yo=
+ur search:</p>=0A            </td>=0A          </tr>=0A        </table>=
+=0A        <!-- end text -->=0A        <!-- text -->=0A        <table w=
+idth=3D"100%" bgcolor=3D"#ffffff" style=3D"margin:0 auto;max-width:600p=
+x;background-color:#ffffff;" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0">=0A          <tr style=3D"width:100%;border:0;">=0A            <=
+td style=3D"padding:0px 4% 30px;color:#0f0f0f;">=0A              <p ali=
+gn=3D"center" style=3D"font-size:20px;font-weight:bold;line-height:22px=
+;font-family: Arial, sans-serif;padding: 0; margin: 0;">Deloitte/Bangal=
+ore</p>=0A            </td>=0A          </tr>=0A        </table>=0A    =
+    <!-- end text -->=0A        <!-- call to action -->=0A        <tabl=
+e width=3D"100%" bgcolor=3D"#ffffff" style=3D"margin:0 auto;max-width:6=
+00px;background-color:#ffffff;" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0">=0A          <tbody>=0A            <tr>=0A              <td s=
+tyle=3D"word-break:break-word;font-size:0;padding:0px 10% 30px;" align=3D=
+"center">=0A                <table cellpadding=3D"0" cellspacing=3D"0" =
+style=3D"border:none;border-radius:5px;width:100%;margin: 0; padding: 0=
+;" align=3D"center" border=3D"0">=0A                  <tbody>=0A       =
+             <tr>=0A                      <td height=3D"56" style=3D"ba=
+ckground:#ff206e;border-radius:5px;cursor:auto;color:#ffffff;" align=3D=
+"center" valign=3D"middle" bgcolor=3D"#ff206e">=0A                     =
+   <a track=3D"yes" href=3D"https://in.jobrapido.com/?jr_payload=3DeyJh=
+bGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwcm9kdWN0IjoiT05FVEFQIiwidGltZXN0YW=
+1wIjoxNzUyNTg0NDI2OTUyLCJhY3Rpb24iOiJDT05GSVJNIiwiY29tbXVuaWNhdGlvbl9pZ=
+CI6IjJkMTY0MTExLTJhZGEtNDljYi1hM2ZlLTMzNzYwNmFjNWQ0NSIsImpvYnNlZWtlcl9p=
+ZCI6MjUwMzI2MDkzNTY3LCJwYXlsb2FkIjp7IndoYXQiOiJkZWxvaXR0ZSIsIndoZXJlIjo=
+iYmFuZ2Fsb3JlIiwicmFkaXVzIjoiIn19.9hMMlvHHzjjeS3OgEbQT906Gp5IsmDTGwlPZ_=
+i4PtEU" style=3D"padding: 0; margin: 0;display:inline-block;text-decora=
+tion:none;background:#ff206e;border-radius:5px;color:#ffffff;font-famil=
+y:Arial, sans-serif;font-size:16px;font-weight:bold;padding:18px 0px;li=
+ne-height:20px;width:100%;text-transform:uppercase;" target=3D"_blank">=
+=0A                          <span style=3D"color:#ffffff;">Confirm Job=
+ Alert </span>=0A                        </a>=0A                      <=
+/td>=0A                    </tr>=0A                  </tbody>=0A       =
+         </table>=0A              </td>=0A            </tr>=0A         =
+ </tbody>=0A        </table>=0A        <!-- end call to action -->=0A  =
+      <!-- text -->=0A        <table width=3D"100%" bgcolor=3D"#ffffff"=
+ style=3D"margin:0 auto;max-width:600px;background-color:#ffffff;" bord=
+er=3D"0" cellspacing=3D"0" cellpadding=3D"0">=0A          <tr style=3D"=
+width:100%;border:0;">=0A            <td style=3D"padding:0px 4% 30px;c=
+olor:#0f0f0f;">=0A              <p align=3D"center" style=3D"font-size:=
+16px;font-weight:bold;line-height:22px;font-family: Arial, sans-serif;p=
+adding: 0; margin: 0;">=0A                We would like to wish you the=
+ best of luck with your job search!</p>=0A            </td>=0A         =
+ </tr>=0A        </table>=0A        <!-- end text -->=0A        <!-- fo=
+oter -->=0A        <table width=3D"100%" bgcolor=3D"#E9E9E9" style=3D"m=
+argin:0 auto;max-width:600px;background-color:#E9E9E9;text-align: cente=
+r;" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">=0A=
+          <tr>=0A            <td style=3D"padding:10px 4% 30px;">=0A   =
+           <p align=3D"center" style=3D"text-align:center;font-family:A=
+rial,sans-serif;font-size:12px;margin:0;padding:0;">=0A                =
+<strong>=0A                  <a style=3D"color: #0f0f0f;text-decoration=
+:none;" href=3D"https://in.jobrapido.com/support">Help Center</a> | <a =
+style=3D"color: #0f0f0f;text-decoration:none;" href=3D"https://in.jobra=
+pido.com/?jr_payload=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwcm9kdWN=
+0IjoiQ09ORklSTUFUSU9OX1VOU1VCU0NSSUJFIiwidGltZXN0YW1wIjoxNzUyNTg0NDI2OT=
+UyLCJhY3Rpb24iOiJVTlNVQlNDUklCRSIsImNvbW11bmljYXRpb25faWQiOiJmYzE4ZGQyN=
+C1kZWE4LTQ4MGUtOWU1YS1hYWQ4OTRlYjNhMTMiLCJqb2JzZWVrZXJfaWQiOjI1MDMyNjA5=
+MzU2NywicGF5bG9hZCI6e319.YpXV_9x6PWxRD3n7V9TJqYstKoQQLcsEK9fEmuCNp0k">U=
+nsubscribe</a>=0A                </strong>=0A              </p>=0A     =
+         <p align=3D"center" style=3D"text-align:center;font-family: Ar=
+ial, sans-serif;font-size: 12px;color: #0f0f0f;margin:0;padding: 6px 0 =
+0;">=0A                <b>Jobrapido S.r.l.</b> via Paleocapa, 7 - 20121=
+ Milan - Italy - Tax code and VAT number: IT11876271005 </p>=0A        =
+      <p align=3D"justify" style=3D"font-family: Arial, sans-serif;font=
+-size: 10px;line-height:14px;color: #0f0f0f;margin:0; padding: 10px 0 0=
+;text-align:justify;">=0A                <i>You are receiving this emai=
+l because you subscribed to the Job Alert service, accepting Jobrapido'=
+s <a href=3D"https://in.jobrapido.com/info/general-terms" style=3D"font=
+-family: Arial, sans-serif;color: #0a0a0a;">Terms of Service,</a>  <a h=
+ref=3D"https://in.jobrapido.com/info/privacy-policy" style=3D"font-fami=
+ly: Arial, sans-serif;color: #0a0a0a;">Privacy Policy</a> <strong>and <=
+a href=3D"http://in.jobrapido.com/info/privacy-policy#gdpr" style=3D"co=
+lor:#000">Notice</a> on the semantic analysis and processing of your se=
+arch keywords as well as of the jobs that you click and apply for.=0ATh=
+e email address is stored for the period of time and purposes strictly =
+necessary to request consent. The Job Alert service will be activated o=
+nce you click the links indicated in this email.</strong></i>          =
+      </p>=0A            </td>=0A          </tr>=0A        </table>=0A =
+     </td>=0A    </tr>=0A  </table>=0A  <!-- end footer -->=0A  <!--[if=
+ mso]> </td> </tr> </table> <![endif]-->=0A  <!-- end container --><img=
+ src=3D"https://jtag-core.online.app.jobrapido.com/open-email.gif?t=3De=
+vent&amp;ea=3Dopen_email&amp;ec=3Dengagement&amp;el=3D&amp;ev=3D&amp;ei=
+d=3D2d164111-2ada-49cb-a3fe-337606ac5d45&amp;vn=3Dmail&amp;vno=3D1.0">=0A=
+</body></html>

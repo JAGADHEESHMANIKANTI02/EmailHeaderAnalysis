@@ -1,0 +1,478 @@
+Delivered-To: toaccessveo3@gmail.com
+Received: by 2002:a05:7208:4221:b0:a0:f34b:f424 with SMTP id u33csp672312rbf;
+        Sun, 13 Jul 2025 00:11:03 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IGG4Lx4KSkO0CHTWQEcjjUVYu55uHcpv96PtH4Y7Q3pgTTIpW2uo6Iqo743UF/RM94hl25w
+X-Received: by 2002:a05:622a:5a07:b0:4ab:5337:618e with SMTP id d75a77b69052e-4ab533770aemr79930961cf.19.1752390663301;
+        Sun, 13 Jul 2025 00:11:03 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1752390663; cv=none;
+        d=google.com; s=arc-20240605;
+        b=b5I9N3Pb5D8GO5bv43EYO4zmC6J6j7eNtx5zTekNb0TIl6ka0WPJxURYzaInIm/+Bx
+         0luX+CsbMaFFTPD9kQ5QAVxMzKTBD3Je9U+vJPKEXs+sH3PqqvH9ykuXvRYRXQENT9PE
+         MSdI3V3Jr6e9As18mTevQCtIoR7xg5qGX0Xwi3zVe5yKmeg1HikcasYorBVRLTbOdZmV
+         srArV/tsYbdCKgM6YGAWUzNoNw7t0H6Xx6zK3Vx5orhAYTU1Kv2eB27ECssj7KtA554v
+         IN0IkW1JbTJ8dVsMVDtjbM7vlcRNemg68BWfrYlGYp0sFbDwymIUVH0/W/Sp9CGvXW8Q
+         Dtaw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:mime-version:subject:message-id:to:reply-to:from:date
+         :dkim-signature;
+        bh=xDlnixuiChMKNAUM/4LCY0joUgq0ssocPD8intaEhMs=;
+        fh=K18JjfMOcMyvpa6mBp0ygJu0mhc8LgXD++pObcz5lFU=;
+        b=kvOLbncxvHXwPSqAx9zChGcU3XMXKfZaOOLvJnbB8/D+nBwYbYHUXvciCfXZSLRSrr
+         ey0gsxwaw+dCF53QAraVYlgLk+oTkPhsVGXtFRkxxskDp73Iy4AAAhDSIimVefak9Snz
+         ul2iaKmBXAnsQR+gYkZ+mdSUNlUIwwZazxTZ26GRKV4vp8QxQkyWliAy16D4YPN8y45b
+         agZ1DfN92Qb7VnTmROmT2YZiveS5mNxG09fBxEpqJ4f3QFjQq2QTd7I9LsIKL8IYWSp2
+         3S5k5017wFXxNk/9RZ7Z+SFF64LlDRRHMAqGDbZrQzON9sHge9qrQiAdkdhVG1/Y/rjZ
+         gsQQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@freshchat.com header.s=fchat header.b=h9pjrbDQ;
+       spf=pass (google.com: domain of bounces+us.13.315537272573094-do-not-reply=prepinstaacademy.com@fchatdkim.freshchat.com designates 3.91.171.78 as permitted sender) smtp.mailfrom="bounces+us.13.315537272573094-do-not-reply=prepinstaacademy.com@fchatdkim.freshchat.com"
+Return-Path: <bounces+us.13.315537272573094-do-not-reply=prepinstaacademy.com@fchatdkim.freshchat.com>
+Received: from mail-us19.freshemail.io (mail-us19.freshemail.io. [3.91.171.78])
+        by mx.google.com with ESMTPS id d75a77b69052e-4a9edcf5051si77844931cf.163.2025.07.13.00.11.03
+        for <toaccessveo3@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Sun, 13 Jul 2025 00:11:03 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+us.13.315537272573094-do-not-reply=prepinstaacademy.com@fchatdkim.freshchat.com designates 3.91.171.78 as permitted sender) client-ip=3.91.171.78;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@freshchat.com header.s=fchat header.b=h9pjrbDQ;
+       spf=pass (google.com: domain of bounces+us.13.315537272573094-do-not-reply=prepinstaacademy.com@fchatdkim.freshchat.com designates 3.91.171.78 as permitted sender) smtp.mailfrom="bounces+us.13.315537272573094-do-not-reply=prepinstaacademy.com@fchatdkim.freshchat.com"
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/relaxed; t=1752390663;
+	s=fchat; d=freshchat.com;
+	h=Date:From:Reply-To:To:Message-ID:Subject:MIME-Version:Content-Type;
+	bh=xDlnixuiChMKNAUM/4LCY0joUgq0ssocPD8intaEhMs=;
+	b=h9pjrbDQaXyCDrJFIefAcyDg2pwubpYD67GQ5JE+3b3yK5JzZCQbze5jD+pTftqA
+	3YzmcyCyPmBtsiirmwNd+DoC1Zm3HbkS8QPL8ydegQ9hz9mtnbftH2S1Gbi/X58mNmx
+	bqC4Wc1AT9Xsp0Iyl8F8GeYGi+7CuXQAI6KvsftdB39vAokR5cfji7G5XOb9Gn4AWFr
+	Q86U2+3IOfpuzoP+Tda3dqO0S9pgWVp+6iTUEUqz/wM12w7jQY0H1Nu56/CfYRJjHbD
+	CQ4lRLspGINhLG4l0xIaaK4MP8+OT0gsUb0UcvxFolF4tXKbywFZm/xwpaHZcJLULem
+	6nRm+iSCwA==
+Return-Path: bounces+us.13.315537272573094-do-not-reply=prepinstaacademy.com@fchatdkim.freshchat.com
+Date: Sun, 13 Jul 2025 07:11:02 +0000 (UTC)
+From: Priyal Kataria <do-not-reply@prepinstaacademy.com>
+Reply-To: do-not-reply@prepinstaacademy.com
+To: toaccessveo3@gmail.com
+Message-ID: <4fc30531-8d4d-4daf-9421-6d280e691059-CE-hf108-CE-13-CE-toaccessveo3=gmail.com.production-campaign-consumer-deployment-green-6d885869bb-7sqhj@email.freshchat.com>
+Subject: Sakshi got placed at 47 LPA, it is your time to shine now with
+ PrepInsta Prime!
+MIME-Version: 1.0
+Content-Type: multipart/alternative; 
+	boundary="----=_Part_11796013_1300340210.1752390662657"
+X-IS-SALES-360: false
+X-Received: from  ([])by mailservice-internal.freshworks.com (freshworks smtp-app server) with HTTPS ID 4fc30531-8d4d-4daf-9421-6d280e691059-CE-hf108-CE-13-CE-toaccessveo3=gmail.com; Sun, 13 Jul 2025 07:11:02 +0000 (UTC)
+Feedback-ID: appId_bd_accId_dbffdhchcfhdaje:appId_bd_accId_dbffdhchcfhdaje:appId_bd:freshemail
+X-MESSAGEID: CgZFXRgGyulh4yjoRIbD8wPCzV5G7KzbcGpM/k4zOF2xfGyIKplMtrsGyApyWYR6r9ahvcyo7OCNMCigk7tWhaPAGmWhwnOFjMQdNXXo4mLVghfpaTVF0YkEYwG5XCc9FUzCbd88pk1s5i8is6/Xovt+GktEhvEhYaAo53zytxY=
+
+------=_Part_11796013_1300340210.1752390662657
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+Hi toaccessveo3, Don't you want to Get Placed, like Sakshi Varshney at Tier=
+-1 Product and Service-Based Companies with a Package of 45+ LPA The Start =
+of the Placement Season is here =F0=9F=8E=8A Time to put your foot on the p=
+edal and get yourself associated with these Top-Notch Companies under the G=
+uidance of Industry Experts from PrepInsta Prime =F0=9F=92=9A Want Guidance=
+, fill this form out: Get Mentor Guidance Now! Follow PrepInsta on all the =
+Social Media Handles and do not miss out on any latest opportunities/Job Up=
+dates! Unsubscribe
+------=_Part_11796013_1300340210.1752390662657
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+<!doctype html>
+<html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:schemas-microso=
+ft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:office">
+ <head>
+  <title></title>
+  <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0">
+  <style type=3D"text/css">#outlook a{padding:0}.ReadMsgBody{width:100%}.Ex=
+ternalClass{width:100%}.ExternalClass *{line-height:100%}body{margin:0;padd=
+ing:0;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%}table,td{bord=
+er-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt}img{border:0=
+;height:auto;line-height:100%;outline:none;text-decoration:none;-ms-interpo=
+lation-mode:bicubic}p{display:block;margin:0}</style>
+  <style type=3D"text/css">@media only screen and (max-width:480px){@-ms-vi=
+ewport{width:320px}@viewport{width:320px}}</style>
+  <link href=3D"https://fonts.googleapis.com/css?family=3DUbuntu:300,400,50=
+0,700" rel=3D"stylesheet" type=3D"text/css">
+  <style type=3D"text/css">@import url(https://fonts.googleapis.com/css?fam=
+ily=3DUbuntu:300,400,500,700);</style>
+  <style type=3D"text/css">@media only screen and (min-width:480px){.mj-col=
+umn-per-100{width:100%!important}}</style>
+ </head>
+ <body>
+  <div class=3D"mj-container" style=3D"background-color:#f2f5f7;">
+   <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" style=
+=3D"font-size:0px;width:100%;" border=3D"0">
+    <tbody>
+     <tr>
+      <td>
+       <div style=3D"margin:0px auto;max-width:600px;">
+        <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" st=
+yle=3D"background: #f2f5f7;font-size:0px;width:100%;" align=3D"center" bord=
+er=3D"0">
+         <tbody>
+          <tr>
+           <td style=3D"text-align:center;vertical-align:top;direction:ltr;=
+font-size:0px;padding:20px 0px 20px 0px;">
+            <div class=3D"mj-column-per-100 outlook-group-fix" style=3D"ver=
+tical-align:top;display:inline-block;direction:ltr;font-size:13px;text-alig=
+n:left;width:100%;">
+             <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"=
+0" width=3D"100%" border=3D"0">
+              <tbody>
+               <tr>
+                <td style=3D"word-wrap:break-word;font-size:0px;padding:0px=
+ 0px 0px 0px;" align=3D"center">
+                 <table role=3D"presentation" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"border-collapse:collapse;border-spacing:0px;" align=3D"cent=
+er" border=3D"0">
+                  <tbody>
+                   <tr>
+                    <td><img alt=3D"" title=3D"" src=3D"https://fc-use1-00-=
+pics-bkt-00.s3.amazonaws.com/73c23c8171ab63ac5ee3e9c8e4200c9fc7507f44a49d5d=
+02a7409f1bed852af3/f_marketingpicFull/u_3156c16607c76853439b54aa4367cd418ef=
+64e27874761c4390327a82c9eb3f3/img_ujlhjv0arr_309846e8a204e3fcb6f278858d26b2=
+66cf317ce4f79744b3b718ee9a7884e2ea.png" style=3D"border:none;border-radius:=
+0px;display:block;font-size:13px;outline:none;text-decoration:none;width:au=
+to;height:85px;margin: 10px 0;"></td>
+                   </tr>
+                  </tbody>
+                 </table></td>
+               </tr>
+               <tr>
+                <td style=3D"word-wrap:break-word;font-size:0px;padding:20p=
+x;background: #ffffff; border-radius: 4px;" align=3D"left">
+                 <div style=3D"cursor:auto;color:#455a64;font-family:Roboto=
+,RobotoDraft,Helvetica,Arial,sans-serif;font-size:13px;line-height: 1.7;tex=
+t-align:left;">
+                  <p><span style=3D"font-size:13px;"></span></p>
+                  <p>Hi <span class=3D"cp-recepient-highlight" contentedita=
+ble=3D"false">toaccessveo3</span>,<br><br>Don't you want to <strong>Get Pla=
+ced</strong>, like Sakshi Varshney at <strong>Tier-1 Product and Service-Ba=
+sed Companies</strong> with a <strong>Package of 45+ LPA</strong></p>
+                  <p><br></p>
+                  <p>The <strong>Start of the Placement Season</strong> is =
+here <span style=3D"color: rgba(9, 30, 66, 0.87); font-family: -apple-syste=
+m, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, &qu=
+ot;Fira Sans&quot;, &quot;Droid Sans&quot;, Cantarell, sans-serif; font-siz=
+e: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-c=
+aps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-ali=
+gn: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: =
+0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color:=
+ rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-st=
+yle: initial; text-decoration-color: initial; display: inline !important; f=
+loat: none;">=F0=9F=8E=8A</span><br><br>Time to put your foot on the pedal =
+and get yourself associated with these Top-Notch Companies under the Guidan=
+ce of Industry Experts from PrepInsta Prime =F0=9F=92=9A<br><br><strong>Wan=
+t Guidance, fill this form out</strong>: <a class=3D"fr-strong fr-green" hr=
+ef=3D"https://forms.gle/LhSypnMNnKySwJJY7" rel=3D"noopener noreferrer" targ=
+et=3D"_blank">Get Mentor Guidance Now</a>!<br><br><strong><span style=3D"co=
+lor: rgb(69, 90, 100); font-family: Roboto, RobotoDraft, Helvetica, Arial, =
+sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: no=
+rmal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; =
+orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widow=
+s: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: norma=
+l; background-color: rgb(255, 255, 255); text-decoration-thickness: initial=
+; text-decoration-style: initial; text-decoration-color: initial; display: =
+inline !important; float: none;">Follow&nbsp;</span></strong><span style=3D=
+"color: rgb(69, 90, 100); font-family: Roboto, RobotoDraft, Helvetica, Aria=
+l, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures:=
+ normal; font-variant-caps: normal; font-weight: 400; letter-spacing: norma=
+l; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; wi=
+dows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: no=
+rmal; background-color: rgb(255, 255, 255); text-decoration-thickness: init=
+ial; text-decoration-style: initial; text-decoration-color: initial; displa=
+y: inline !important; float: none;"><strong>PrepInsta on all the Social Med=
+ia Handles</strong></span><strong><span style=3D"color: rgb(69, 90, 100); f=
+ont-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif; font-size: 1=
+3px; font-style: normal; font-variant-ligatures: normal; font-variant-caps:=
+ normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: =
+left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px;=
+ -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb=
+(255, 255, 255); text-decoration-thickness: initial; text-decoration-style:=
+ initial; text-decoration-color: initial; display: inline !important; float=
+: none;">&nbsp;and do not miss out on any latest opportunities/Job Updates!=
+</span><br style=3D"box-sizing: border-box; --tw-shadow: 0 0 rgba(0,0,0,0);=
+ --tw-ring-inset: var(--tw-empty, ); --tw-ring-offset-width: 0px; --tw-ring=
+-offset-color: #fff; --tw-ring-color: rgba(59, 130, 246, 0.5); --tw-ring-of=
+fset-shadow: 0 0 rgba(0,0,0,0); --tw-ring-shadow: 0 0 rgba(0,0,0,0); color:=
+ rgb(69, 90, 100); font-family: Roboto, RobotoDraft, Helvetica, Arial, sans=
+-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal=
+; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orph=
+ans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2=
+; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; b=
+ackground-color: rgb(255, 255, 255); text-decoration-thickness: initial; te=
+xt-decoration-style: initial; text-decoration-color: initial;"><br style=3D=
+"box-sizing: border-box; --tw-shadow: 0 0 rgba(0,0,0,0); --tw-ring-inset: v=
+ar(--tw-empty, ); --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff=
+; --tw-ring-color: rgba(59, 130, 246, 0.5); --tw-ring-offset-shadow: 0 0 rg=
+ba(0,0,0,0); --tw-ring-shadow: 0 0 rgba(0,0,0,0); color: rgb(69, 90, 100); =
+font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif; font-size: =
+13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps=
+: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align:=
+ left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px=
+; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rg=
+b(255, 255, 255); text-decoration-thickness: initial; text-decoration-style=
+: initial; text-decoration-color: initial;"><span style=3D"box-sizing: bord=
+er-box; --tw-shadow: 0 0 rgba(0,0,0,0); --tw-ring-inset: var(--tw-empty, );=
+ --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color=
+: rgba(59, 130, 246, 0.5); --tw-ring-offset-shadow: 0 0 rgba(0,0,0,0); --tw=
+-ring-shadow: 0 0 rgba(0,0,0,0); color: rgb(69, 90, 100); font-family: Robo=
+to, RobotoDraft, Helvetica, Arial, sans-serif; font-size: 13px; font-style:=
+ normal; font-variant-ligatures: normal; font-variant-caps: normal; font-we=
+ight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-inden=
+t: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-st=
+roke-width: 0px; white-space: normal; text-decoration-thickness: initial; t=
+ext-decoration-style: initial; text-decoration-color: initial; background-c=
+olor: rgb(255, 255, 255); float: none; display: inline !important;">&nbsp; =
+&nbsp;</span><a href=3D"https://prepin.family/email-instagram/" rel=3D"noop=
+ener noreferrer" style=3D"box-sizing: border-box; --tw-shadow: 0 0 rgba(0,0=
+,0,0); --tw-ring-inset: var(--tw-empty, ); --tw-ring-offset-width: 0px; --t=
+w-ring-offset-color: #fff; --tw-ring-color: rgba(59, 130, 246, 0.5); --tw-r=
+ing-offset-shadow: 0 0 rgba(0,0,0,0); --tw-ring-shadow: 0 0 rgba(0,0,0,0); =
+background-color: transparent; color: rgb(44, 92, 197); text-decoration: no=
+ne; outline: 0px !important; transition: color 0.1s linear 0s, background-c=
+olor 0.1s ease-in 0s; font-family: Roboto, RobotoDraft, Helvetica, Arial, s=
+ans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: nor=
+mal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; o=
+rphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows=
+: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal=
+;" target=3D"_blank"><img style=3D"max-width:100%;" src=3D"https://fc-use1-=
+00-pics-bkt-00.s3.amazonaws.com/73c23c8171ab63ac5ee3e9c8e4200c9fc7507f44a49=
+d5d02a7409f1bed852af3/f_faq-image/u_3156c16607c76853439b54aa4367cd418ef64e2=
+7874761c4390327a82c9eb3f3/img_qj938ku96q_4ed1f579e3dbcce11dfa0207e11780c106=
+1af212a076231a69438f3faaf2da75.png" height=3D"31px" alt=3D"" style=3D"box-s=
+izing: border-box; --tw-shadow: 0 0 rgba(0,0,0,0); --tw-ring-inset: var(--t=
+w-empty, ); --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw=
+-ring-color: rgba(59, 130, 246, 0.5); --tw-ring-offset-shadow: 0 0 rgba(0,0=
+,0,0); --tw-ring-shadow: 0 0 rgba(0,0,0,0); border: 0px; height: auto; line=
+-height: 13px; outline: none; text-decoration: none; max-width: 100%;" clas=
+s=3D"fr-fic fr-dii"></a><span style=3D"color: rgb(69, 90, 100); font-family=
+: Roboto, RobotoDraft, Helvetica, Arial, sans-serif; font-size: 13px; font-=
+style: normal; font-variant-ligatures: normal; font-variant-caps: normal; f=
+ont-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text=
+-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-t=
+ext-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255,=
+ 255); text-decoration-thickness: initial; text-decoration-style: initial; =
+text-decoration-color: initial; display: inline !important; float: none;">&=
+nbsp; &nbsp;</span><a href=3D"https://prepin.family/email-whatsapp/" rel=3D=
+"noopener noreferrer" style=3D"box-sizing: border-box; --tw-shadow: 0 0 rgb=
+a(0,0,0,0); --tw-ring-inset: var(--tw-empty, ); --tw-ring-offset-width: 0px=
+; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59, 130, 246, 0.5); -=
+-tw-ring-offset-shadow: 0 0 rgba(0,0,0,0); --tw-ring-shadow: 0 0 rgba(0,0,0=
+,0); background-color: transparent; color: rgb(44, 92, 197); text-decoratio=
+n: none; outline: 0px !important; transition: color 0.1s linear 0s, backgro=
+und-color 0.1s ease-in 0s; font-family: Roboto, RobotoDraft, Helvetica, Ari=
+al, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures=
+: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: norm=
+al; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; w=
+idows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: n=
+ormal;" target=3D"_blank"><img src=3D"https://fc-use1-00-pics-bkt-00.s3.ama=
+zonaws.com/73c23c8171ab63ac5ee3e9c8e4200c9fc7507f44a49d5d02a7409f1bed852af3=
+/f_faq-image/u_3156c16607c76853439b54aa4367cd418ef64e27874761c4390327a82c9e=
+b3f3/img_ne6qssk9im_3cfe7bf7320cd0e41f27de0d4b2684b50d01fcd74cd37d14eb37950=
+a46cec61e.png" alt=3D"" style=3D"box-sizing: border-box; --tw-shadow: 0 0 r=
+gba(0,0,0,0); --tw-ring-inset: var(--tw-empty, ); --tw-ring-offset-width: 0=
+px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59, 130, 246, 0.5);=
+ --tw-ring-offset-shadow: 0 0 rgba(0,0,0,0); --tw-ring-shadow: 0 0 rgba(0,0=
+,0,0); border: 0px; height: auto; line-height: 13px; outline: none; text-de=
+coration: none;" class=3D"fr-fic fr-dii"></a><span style=3D"color: rgb(69, =
+90, 100); font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif; f=
+ont-size: 13px; font-style: normal; font-variant-ligatures: normal; font-va=
+riant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; t=
+ext-align: left; text-indent: 0px; text-transform: none; widows: 2; word-sp=
+acing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background=
+-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decora=
+tion-style: initial; text-decoration-color: initial; display: inline !impor=
+tant; float: none;">&nbsp;&nbsp;</span><a href=3D"https://prepin.family/ema=
+il-telegram/" rel=3D"noopener noreferrer" style=3D"box-sizing: border-box; =
+--tw-shadow: 0 0 rgba(0,0,0,0); --tw-ring-inset: var(--tw-empty, ); --tw-ri=
+ng-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(5=
+9, 130, 246, 0.5); --tw-ring-offset-shadow: 0 0 rgba(0,0,0,0); --tw-ring-sh=
+adow: 0 0 rgba(0,0,0,0); background-color: transparent; color: rgb(44, 92, =
+197); text-decoration: none; outline: 0px !important; transition: color 0.1=
+s linear 0s, background-color 0.1s ease-in 0s; font-family: Roboto, RobotoD=
+raft, Helvetica, Arial, sans-serif; font-size: 13px; font-style: normal; fo=
+nt-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; =
+letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; tex=
+t-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width:=
+ 0px; white-space: normal;" target=3D"_blank"><img src=3D"https://fc-use1-0=
+0-pics-bkt-00.s3.amazonaws.com/73c23c8171ab63ac5ee3e9c8e4200c9fc7507f44a49d=
+5d02a7409f1bed852af3/f_faq-image/u_3156c16607c76853439b54aa4367cd418ef64e27=
+874761c4390327a82c9eb3f3/img_92p761o4tf_be2ca39f4d92dec7a2c8333499a078229dc=
+f876804a0705e991d87aa56a16990.png" alt=3D"" style=3D"box-sizing: border-box=
+; --tw-shadow: 0 0 rgba(0,0,0,0); --tw-ring-inset: var(--tw-empty, ); --tw-=
+ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba=
+(59, 130, 246, 0.5); --tw-ring-offset-shadow: 0 0 rgba(0,0,0,0); --tw-ring-=
+shadow: 0 0 rgba(0,0,0,0); border: 0px; height: auto; line-height: 13px; ou=
+tline: none; text-decoration: none;" class=3D"fr-fic fr-dii"></a><span styl=
+e=3D"color: rgb(69, 90, 100); font-family: Roboto, RobotoDraft, Helvetica, =
+Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatu=
+res: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: n=
+ormal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none=
+; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space=
+: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: =
+initial; text-decoration-style: initial; text-decoration-color: initial; di=
+splay: inline !important; float: none;">&nbsp;&nbsp;</span><a href=3D"http:=
+//www.youtube.com/prepinsta?sub_confirmation=3D1" rel=3D"noopener noreferre=
+r" style=3D"box-sizing: border-box; --tw-shadow: 0 0 rgba(0,0,0,0); --tw-ri=
+ng-inset: var(--tw-empty, ); --tw-ring-offset-width: 0px; --tw-ring-offset-=
+color: #fff; --tw-ring-color: rgba(59, 130, 246, 0.5); --tw-ring-offset-sha=
+dow: 0 0 rgba(0,0,0,0); --tw-ring-shadow: 0 0 rgba(0,0,0,0); background-col=
+or: transparent; color: rgb(44, 92, 197); text-decoration: none; outline: 0=
+px !important; transition: color 0.1s linear 0s, background-color 0.1s ease=
+-in 0s; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif; fon=
+t-size: 13px; font-style: normal; font-variant-ligatures: normal; font-vari=
+ant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; tex=
+t-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spac=
+ing: 0px; -webkit-text-stroke-width: 0px; white-space: normal;" target=3D"_=
+blank"><img src=3D"https://fc-use1-00-pics-bkt-00.s3.amazonaws.com/73c23c81=
+71ab63ac5ee3e9c8e4200c9fc7507f44a49d5d02a7409f1bed852af3/f_faq-image/u_3156=
+c16607c76853439b54aa4367cd418ef64e27874761c4390327a82c9eb3f3/img_mrhqrd2e8m=
+_43a57e0d088a7b86db4df3827c449cb65d853c0b342077dbd24052474ccf55aa.png" alt=
+=3D"" style=3D"box-sizing: border-box; --tw-shadow: 0 0 rgba(0,0,0,0); --tw=
+-ring-inset: var(--tw-empty, ); --tw-ring-offset-width: 0px; --tw-ring-offs=
+et-color: #fff; --tw-ring-color: rgba(59, 130, 246, 0.5); --tw-ring-offset-=
+shadow: 0 0 rgba(0,0,0,0); --tw-ring-shadow: 0 0 rgba(0,0,0,0); border: 0px=
+; height: auto; line-height: 13px; outline: none; text-decoration: none;" c=
+lass=3D"fr-fic fr-dii"></a><span style=3D"color: rgb(69, 90, 100); font-fam=
+ily: Roboto, RobotoDraft, Helvetica, Arial, sans-serif; font-size: 13px; fo=
+nt-style: normal; font-variant-ligatures: normal; font-variant-caps: normal=
+; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; t=
+ext-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webki=
+t-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 2=
+55, 255); text-decoration-thickness: initial; text-decoration-style: initia=
+l; text-decoration-color: initial; display: inline !important; float: none;=
+">&nbsp;&nbsp;</span><a href=3D"http://facebook.com/prepinsta/" rel=3D"noop=
+ener noreferrer" style=3D"box-sizing: border-box; --tw-shadow: 0 0 rgba(0,0=
+,0,0); --tw-ring-inset: var(--tw-empty, ); --tw-ring-offset-width: 0px; --t=
+w-ring-offset-color: #fff; --tw-ring-color: rgba(59, 130, 246, 0.5); --tw-r=
+ing-offset-shadow: 0 0 rgba(0,0,0,0); --tw-ring-shadow: 0 0 rgba(0,0,0,0); =
+background-color: transparent; color: rgb(44, 92, 197); text-decoration: no=
+ne; outline: 0px !important; transition: color 0.1s linear 0s, background-c=
+olor 0.1s ease-in 0s; font-family: Roboto, RobotoDraft, Helvetica, Arial, s=
+ans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: nor=
+mal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; o=
+rphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows=
+: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal=
+;" target=3D"_blank"><img src=3D"https://fc-use1-00-pics-bkt-00.s3.amazonaw=
+s.com/73c23c8171ab63ac5ee3e9c8e4200c9fc7507f44a49d5d02a7409f1bed852af3/f_fa=
+q-image/u_3156c16607c76853439b54aa4367cd418ef64e27874761c4390327a82c9eb3f3/=
+img_84400vl1g0_13d7943a0af2a16a32ea2e25b9fffbc624976bd6f7687993d585b9df3518=
+e88c.png" alt=3D"" style=3D"box-sizing: border-box; --tw-shadow: 0 0 rgba(0=
+,0,0,0); --tw-ring-inset: var(--tw-empty, ); --tw-ring-offset-width: 0px; -=
+-tw-ring-offset-color: #fff; --tw-ring-color: rgba(59, 130, 246, 0.5); --tw=
+-ring-offset-shadow: 0 0 rgba(0,0,0,0); --tw-ring-shadow: 0 0 rgba(0,0,0,0)=
+; border: 0px; height: auto; line-height: 13px; outline: none; text-decorat=
+ion: none;" class=3D"fr-fic fr-dii"></a><span style=3D"color: rgb(69, 90, 1=
+00); font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif; font-s=
+ize: 13px; font-style: normal; font-variant-ligatures: normal; font-variant=
+-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-a=
+lign: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing=
+: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-colo=
+r: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-=
+style: initial; text-decoration-color: initial; display: inline !important;=
+ float: none;">&nbsp; &nbsp;</span><a href=3D"https://prepin.family/email-l=
+inkedin/" rel=3D"noopener noreferrer" style=3D"box-sizing: border-box; --tw=
+-shadow: 0 0 rgba(0,0,0,0); --tw-ring-inset: var(--tw-empty, ); --tw-ring-o=
+ffset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59, 1=
+30, 246, 0.5); --tw-ring-offset-shadow: 0 0 rgba(0,0,0,0); --tw-ring-shadow=
+: 0 0 rgba(0,0,0,0); background-color: transparent; color: rgb(44, 92, 197)=
+; text-decoration: none; outline: 0px !important; transition: color 0.1s li=
+near 0s, background-color 0.1s ease-in 0s; font-family: Roboto, RobotoDraft=
+, Helvetica, Arial, sans-serif; font-size: 13px; font-style: normal; font-v=
+ariant-ligatures: normal; font-variant-caps: normal; font-weight: 400; lett=
+er-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-tr=
+ansform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px=
+; white-space: normal;" target=3D"_blank"><img src=3D"https://fc-use1-00-pi=
+cs-bkt-00.s3.amazonaws.com/73c23c8171ab63ac5ee3e9c8e4200c9fc7507f44a49d5d02=
+a7409f1bed852af3/f_faq-image/u_3156c16607c76853439b54aa4367cd418ef64e278747=
+61c4390327a82c9eb3f3/img_a8pljt7b6l_c501370d652c7e4d7ac26b5308b2bcc0fdd5014=
+6cb479279f8b9a4f19fd79e93.png" alt=3D"" style=3D"box-sizing: border-box; --=
+tw-shadow: 0 0 rgba(0,0,0,0); --tw-ring-inset: var(--tw-empty, ); --tw-ring=
+-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59,=
+ 130, 246, 0.5); --tw-ring-offset-shadow: 0 0 rgba(0,0,0,0); --tw-ring-shad=
+ow: 0 0 rgba(0,0,0,0); border: 0px; height: auto; line-height: 13px; outlin=
+e: none; text-decoration: none;" class=3D"fr-fic fr-dii"></a><span style=3D=
+"color: rgb(69, 90, 100); font-family: Roboto, RobotoDraft, Helvetica, Aria=
+l, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures:=
+ normal; font-variant-caps: normal; font-weight: 400; letter-spacing: norma=
+l; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; wi=
+dows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: no=
+rmal; background-color: rgb(255, 255, 255); text-decoration-thickness: init=
+ial; text-decoration-style: initial; text-decoration-color: initial; displa=
+y: inline !important; float: none;">&nbsp;&nbsp;</span><a href=3D"https://t=
+witter.com/prepinsta" rel=3D"noopener noreferrer" style=3D"box-sizing: bord=
+er-box; --tw-shadow: 0 0 rgba(0,0,0,0); --tw-ring-inset: var(--tw-empty, );=
+ --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color=
+: rgba(59, 130, 246, 0.5); --tw-ring-offset-shadow: 0 0 rgba(0,0,0,0); --tw=
+-ring-shadow: 0 0 rgba(0,0,0,0); background-color: transparent; color: rgb(=
+44, 92, 197); text-decoration: none; outline: 0px !important; transition: c=
+olor 0.1s linear 0s, background-color 0.1s ease-in 0s; font-family: Roboto,=
+ RobotoDraft, Helvetica, Arial, sans-serif; font-size: 13px; font-style: no=
+rmal; font-variant-ligatures: normal; font-variant-caps: normal; font-weigh=
+t: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: =
+0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-strok=
+e-width: 0px; white-space: normal;" target=3D"_blank"><img src=3D"https://f=
+c-use1-00-pics-bkt-00.s3.amazonaws.com/73c23c8171ab63ac5ee3e9c8e4200c9fc750=
+7f44a49d5d02a7409f1bed852af3/f_faq-image/u_3156c16607c76853439b54aa4367cd41=
+8ef64e27874761c4390327a82c9eb3f3/img_dp2st44a0h_77de108f821a926a8950eb3799f=
+9bb07c475721600168dc3e0337e4256616e4c.png" alt=3D"" style=3D"box-sizing: bo=
+rder-box; --tw-shadow: 0 0 rgba(0,0,0,0); --tw-ring-inset: var(--tw-empty, =
+); --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-col=
+or: rgba(59, 130, 246, 0.5); --tw-ring-offset-shadow: 0 0 rgba(0,0,0,0); --=
+tw-ring-shadow: 0 0 rgba(0,0,0,0); border: 0px; height: auto; line-height: =
+13px; outline: none; text-decoration: none;" class=3D"fr-fic fr-dii"></a></=
+strong></p>
+                  <p></p>
+                 </div></td>
+               </tr>
+               <tr>
+                <td style=3D"word-wrap:break-word;font-size:0px;padding:0px=
+ 20px 0px 20px;" align=3D"center">
+                 <div style=3D"cursor:auto;color:#455a64;font-family:Roboto=
+,RobotoDraft,Helvetica,Arial,sans-serif;font-size:13px;line-height: 1.7;tex=
+t-align:center;margin: 10px 0 5px 0px;"></div></td>
+               </tr>
+               <tr>
+                <td style=3D"word-wrap:break-word;font-size:0px;padding:0px=
+ 20px 0px 20px;" align=3D"center">
+                 <div style=3D"cursor:auto;color:#455a64;font-family:Roboto=
+,RobotoDraft,Helvetica,Arial,sans-serif;font-size:13px;line-height: 1.7;tex=
+t-align:center;">
+                  <p style=3D"margin-bottom: 0px;font-size: 12px;color: #7C=
+818B;"></p>
+                 </div></td>
+               </tr>
+               <tr>
+                <td style=3D"word-wrap:break-word;font-size:0px;padding:0px=
+ 20px 0px 20px;" align=3D"center">
+                 <div style=3D"cursor:auto;color:#455a64;font-family:Roboto=
+,RobotoDraft,Helvetica,Arial,sans-serif;font-size:13px;line-height: 1.7;tex=
+t-align:center;">
+                  <p style=3D"font-size: 12px;color: #7C818B;"><a href=3D"h=
+ttps://web.freshchat.com/app/services/email/unsubscribe/eyJhcHBJZCI6IjMxNTU=
+zNzI3MjU3MzA5NCIsInJ1bGVJZCI6IjU5MDAxIiwidXNlcklkIjoiMTAyMjUwNjE4NDEyODg0Ny=
+J9" target=3D"_blank" style=3D"color: #7C818B;font-size: 13px;text-decorati=
+on: none;">Unsubscribe</a></p>
+                 </div></td>
+               </tr>
+              </tbody>
+             </table>
+            </div></td>
+          </tr>
+         </tbody>
+        </table>
+       </div></td>
+     </tr>
+    </tbody>
+   </table>
+  </div><img src=3D"https://us-ev.freshemail.net/v1/opn/cNuVfX4cSReEAXDmo-C=
+LQw" style=3D"width:0px;max-height:0px;overflow:hidden">
+ </body>
+</html>
+------=_Part_11796013_1300340210.1752390662657--

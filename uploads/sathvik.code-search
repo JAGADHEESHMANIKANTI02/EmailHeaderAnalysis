@@ -1,0 +1,30 @@
+# Query: sathvik
+# ContextLines: 1
+
+7 results - 3 files
+
+email-analyzer.py:
+  340          "Name": "EmailAnalyzer",
+  341:         "Url": "https://github.com/JAGADHEESHMANIKANTI02/EmailHeaderAnalysis",
+  342          "Version": "2.0"
+
+reports\report.html:
+  201                                      <td>URL</td>
+  202:                                     <td><a href="https://github.com/JAGADHEESHMANIKANTI02/EmailHeaderAnalysis">https://github.com/JAGADHEESHMANIKANTI02/EmailHeaderAnalysis</a></td>
+  203                                  </tr>
+
+uploads\Monthly settlement_ Balance transferred.eml:
+    1: Delivered-To: manikantijagadheesh02@gmail.com
+    2  Received: by 2002:ac4:c85a:0:b0:700:2bc8:86d4 with SMTP id a26csp855457pim;
+
+   34          by mx.google.com with ESMTPS id 41be03b00d2f7-ad51aeddbd5si7382275a12.169.2025.02.08.03.31.45
+   35:         for <manikantijagadheesh02@gmail.com>
+   36          (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+
+   58  From: Groww <noreply@groww.in>
+   59: To:  manikantijagadheesh02@gmail.com
+   60  Subject: Monthly settlement: Balance transferred
+
+  135  ine-height: 170%; color: #44475b; margin: 0; padding: 0; width: 90%; " widt=
+  136: h=3D"100%">Hello Manikanti Jagadheesh,<br />
+  137  =09=09=09<br />
